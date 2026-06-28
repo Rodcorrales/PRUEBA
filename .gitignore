@@ -1,0 +1,10 @@
+# Windows
+Thumbs.db
+Desktop.ini
+
+# Office temp files
+~$*.xlsx
+~$*.docx
+
+# Claude Code
+.claude/settings.local.json
